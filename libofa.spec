@@ -5,10 +5,10 @@
 Summary:	Open Fingerprint Architecture library
 Name:		libofa
 Version:	0.9.3
-Release:	31
+Release:	32
 License:	GPLv2
 Group:		System/Libraries
-Url:		https://code.google.com/p/musicip-libofa/
+Url:		https://github.com/tanob/libofa
 Source0:	http://musicip-libofa.googlecode.com/files/%{name}-%{version}.tar.gz
 Patch0:		libofa-build-fix.patch
 Patch1:		libofa-gcc43.diff
